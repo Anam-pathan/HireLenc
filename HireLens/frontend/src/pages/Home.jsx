@@ -88,8 +88,8 @@ export default function Home() {
           </div>
           <div className="testimonial-grid">
             {[
-              ["VR", "Viren R.", "Candidate", "The resume score makes weak sections obvious without making the process feel complicated."],
-              ["AR", "Aarav M.", "Placement Lead", "Job matching turns a long description into clear skills, gaps, and next steps."],
+              ["VR", "Sohel R.", "Candidate", "The resume score makes weak sections obvious without making the process feel complicated."],
+              ["AR", "Anam P.", "Placement Lead", "Job matching turns a long description into clear skills, gaps, and next steps."],
               ["NS", "Neha S.", "Recruiter", "The interface feels clean, fast, and focused on the decisions candidates actually need."],
             ].map(([initials, name, role, quote]) => (
               <article key={name} className="testimonial-card reveal">
